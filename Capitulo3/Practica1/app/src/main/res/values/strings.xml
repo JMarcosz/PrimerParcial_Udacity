@@ -1,0 +1,25 @@
+<!-- Copyright 2018 Google Inc.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+    http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License. -->
+
+<resources>
+    <string name="app_name">About Me</string>
+    <!-- Break paragraphs without extra spacing, by putting \n at the beginning of next line.-->
+    <string name="bio">Jean Marte \n\ \n\Soy un profesional dominicano con más de 15 años de experiencia en el área de tecnología y sistemas empresariales. A lo largo de su trayectoria ha liderado la implementación, análisis y desarrollo de soluciones sobre SAP Business One en entornos SQL y HANA, especializándose en reportes financieros, impuestos y control de costos.
+        Su experiencia incluye la gestión de proyectos de Business Intelligence (BI), automatización de procesos, desarrollo de consultas SQL avanzadas, integración de datos con Power BI, así como el diseño de add-ons en C# .NET y servicios en Angular y Node.js.
+
+Además de su rol en sistemas ERP, Jean ha trabajado en la administración de servidores Windows y Linux, virtualización con Hyper-V y VMware, y seguridad de redes corporativas.
+
+Su enfoque combina la optimización de procesos empresariales, la innovación tecnológica y el liderazgo en proyectos de transformación digital, contribuyendo al crecimiento y modernización de la organización en la que colabora.</string>
+    <string name="what_is_your_nickname">What is your Nickname?</string>
+    <string name="done">Done</string>
+    <string name="yellow_star">Yellow star</string>
+    <string name="name">Aleks Haecky</string>
+</resources>
